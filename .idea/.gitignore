@@ -1,55 +1,27 @@
-# Maven target folder
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# ОС
+.DS_Store
+Thumbs.db
 
-# Allure results folder
-allure-results/
-
-# IntelliJ IDEA
+# IDE
 .idea/
 *.iml
-*.iws
 *.ipr
+*.iws
+.vscode/
 *.xml
 
+# Maven / Build
+target/
+out/
+bin/
 
-# Eclipse
-.apt_generated/
-.classpath
-.factorypath
-.project
-.settings/
-.springBeans/
-.sts4-cache/
-
-# NetBeans
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-# VS Code
-.vscode/
-
-# Mac OS
-.DS_Store
-
-# Logs
+# Логи и временные файлы
 *.log
-
-# Temporary files
 *.tmp
 *.temp
 
-# Misc
-*.swp
-*.swo
-
-# Git ignore itself
-.gitignore
+# Скомпилированные классы и артефакты
+*.class
+*.jar
+*.war
+*.ear
